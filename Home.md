@@ -3,7 +3,7 @@ en la cual desarrollaremos una aplicación para el control y manejo de un restau
 
 Integrantes del Grupo
 
-Diana Marcela Sanchez
-Ronal Gabriel Reina
-Andres Felipe Ochoa
+-Diana Marcela Sanchez
+-Ronal Gabriel Reina
+-Andres Felipe Ochoa
 
