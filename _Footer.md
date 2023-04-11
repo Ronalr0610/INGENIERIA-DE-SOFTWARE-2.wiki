@@ -1,1 +1,0 @@
-![](file:///C:/Users/ronal.reina/Pictures/restaurant-pos.webp)
