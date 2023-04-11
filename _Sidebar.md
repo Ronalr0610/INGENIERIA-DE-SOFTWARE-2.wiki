@@ -1,5 +1,5 @@
 ## Planeación
-->[Documento proyecto](https://github.com/Ronalr0610/Analisis_Alg-biblioteca/wiki/Contrato_APP_Biblioteca)
+->[Documento proyecto](https://github.com/Ronalr0610/INGENIERIA-DE-SOFTWARE-2/files/11205491/Proyecto.3.docx)
 -------
 ->[Acta Inicio](Acta_Inicio)
 -------
